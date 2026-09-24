@@ -1,44 +1,63 @@
 # 🤖 Thiranex Internship — Task 2
-## Predictive Modeling | Customer Churn
+## Customer Churn Prediction
 
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Scikit--learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 
-A supervised machine-learning project completed for Thiranex Internship Task 2, using the IBM Telco Customer Churn dataset.
+A supervised machine-learning project completed for **Thiranex Internship — Task 2**, focused on predicting customer churn using the IBM Telco Customer Churn dataset.
 
 ## 🎯 Objective
-Build, evaluate, and compare classification models for predicting customer churn.
 
-### 🔬 Workflow
-- Data inspection and preprocessing
+Build and evaluate classification models that identify customers who are likely to churn.
+
+## 🔄 End-to-End Workflow
+
+**Inspect → Preprocess → Encode → Scale → Train → Evaluate → Compare**
+
+- Dataset inspection and data-quality checks
 - Missing-value handling
-- Numerical scaling
+- Numerical feature scaling
 - Categorical one-hot encoding
 - Train/test split
-- Model training
+- Classification model training
 - Confusion matrix and ROC analysis
 - ROC-AUC comparison
 - Feature-importance analysis
 
-## 🧠 Models
+## 🧠 Models Evaluated
+
 | Model | Accuracy | ROC-AUC |
 |---|---:|---:|
 | **Logistic Regression** | **80.55%** | **0.8419** |
 | Random Forest | 80.13% | 0.8387 |
 | Decision Tree | 79.13% | 0.8351 |
 
-Based on the documented evaluation, Logistic Regression produced the highest ROC-AUC and accuracy among the three tested models.
-
-## 🛠️ Stack
-Python · Pandas · NumPy · Scikit-learn · Matplotlib · Google Colab
+These figures are the documented results from the project notebook.
 
 ## 📊 Evaluation
-Accuracy · Precision · Recall · F1-score · ROC-AUC · Confusion matrix · ROC curves
+
+Accuracy · Precision · Recall · F1-score · ROC-AUC · Confusion Matrix · ROC Curve
+
+## 🛠️ Tech Stack
+
+Python · Pandas · NumPy · Scikit-learn · Matplotlib · Google Colab
 
 ## 📁 Project
-The complete notebook contains the full preprocessing, modelling, evaluation, visualizations, and conclusions.
 
-### 👨‍💻 Author
+The repository contains the complete notebook with preprocessing, model training, evaluation, visualizations, and conclusions.
+
+## 💡 Skills Demonstrated
+
+Classification · Data Preprocessing · Encoding · Feature Scaling · Model Evaluation · ML Model Comparison · Data Visualization
+
+## 👨‍💻 Author
+
 **Satyam Kumar Singh**  
-B.Tech AI & ML
+B.Tech — Artificial Intelligence & Machine Learning
+
+[GitHub](https://github.com/satyamkr11)
+
+---
+
+**Thiranex Internship · Task 2 · Predictive Modeling**
