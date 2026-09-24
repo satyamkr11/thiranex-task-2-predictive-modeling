@@ -1,123 +1,44 @@
-# Thiranex Task 2 — Predictive Modeling Using Machine Learning
+# 🤖 Thiranex Internship — Task 2
+## Predictive Modeling | Customer Churn
 
-## 📌 Project Overview
+[![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![Scikit--learn](https://img.shields.io/badge/Scikit--learn-ML-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
 
-This project was completed as part of the Thiranex internship Task 2: Predictive Modeling Using Machine Learning.
-
-The objective is to build and compare supervised machine learning models for predicting customer churn using the IBM Telco Customer Churn dataset.
+A supervised machine-learning project completed for Thiranex Internship Task 2, using the IBM Telco Customer Churn dataset.
 
 ## 🎯 Objective
+Build, evaluate, and compare classification models for predicting customer churn.
 
-The project focuses on:
-
-- Preparing and preprocessing customer data
-- Handling missing and categorical values
-- Splitting data into training and testing sets
-- Training multiple classification models
-- Evaluating model performance using multiple metrics
-- Comparing models using ROC-AUC
-- Visualizing performance with a confusion matrix and ROC curves
-- Identifying the best-performing model
-
-## 📊 Dataset
-
-The project uses the IBM Telco Customer Churn dataset.
-
-Each row represents a customer and contains information about:
-
-- Customer demographics
-- Services subscribed
-- Contract information
-- Account information
-- Monthly and total charges
-- Customer churn status
-
-The target variable is **Churn**:
-
-- `No` → 0
-- `Yes` → 1
-
-## 🛠️ Technologies Used
-
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Scikit-learn
-- Google Colab
-- Jupyter Notebook
-
-## 🤖 Machine Learning Models
-
-Three classification algorithms were trained and compared:
-
-1. Logistic Regression
-2. Decision Tree Classifier
-3. Random Forest Classifier
-
-Preprocessing was implemented using Scikit-learn pipelines, including:
-
-- Missing-value imputation
-- Feature scaling for numerical features
-- One-hot encoding for categorical features
-
-## 📈 Model Performance
-
-| Model | Accuracy | Precision | Recall | F1-Score | ROC-AUC |
-|---|---:|---:|---:|---:|---:|
-| **Logistic Regression** | **80.55%** | **65.72%** | **55.88%** | **60.40%** | **0.8419** |
-| Random Forest | 80.13% | 66.10% | 51.60% | 57.96% | 0.8387 |
-| Decision Tree | 79.13% | 63.42% | 50.53% | 56.25% | 0.8351 |
-
-## 🏆 Best Model
-
-**Logistic Regression** achieved the highest ROC-AUC score of **0.8419** and the highest accuracy of **80.55%** among the evaluated models.
-
-The ROC-AUC comparison shows that Logistic Regression provided the strongest overall class-separation performance for this dataset.
-
-## 📉 Model Evaluation
-
-The project includes:
-
-- Confusion matrix for the best-performing model
-- ROC curves for all three models
-- ROC-AUC comparison
-- Classification metrics
-- Random Forest feature importance
-
-The confusion matrix helps evaluate correct and incorrect churn predictions, while the ROC curve shows model performance across different classification thresholds.
-
-## 🔍 Key Findings
-
-- Logistic Regression achieved the best overall performance based on ROC-AUC.
-- Logistic Regression achieved an accuracy of **80.55%**.
-- Random Forest achieved **80.13% accuracy**.
-- Decision Tree achieved **79.13% accuracy**.
-- Logistic Regression achieved the highest ROC-AUC of **0.8419**.
-- The comparison demonstrates that a more complex model does not necessarily provide the best performance for every dataset.
-
-## 📁 Project File
-
-The complete Jupyter Notebook contains:
-
-- Data loading
-- Data inspection
-- Data preprocessing
-- Exploratory analysis
+### 🔬 Workflow
+- Data inspection and preprocessing
+- Missing-value handling
+- Numerical scaling
+- Categorical one-hot encoding
+- Train/test split
 - Model training
-- Model evaluation
-- Confusion matrix
-- ROC curve comparison
-- Feature importance
-- Final model comparison
-- Key findings and conclusion
+- Confusion matrix and ROC analysis
+- ROC-AUC comparison
+- Feature-importance analysis
 
-## 📚 Reference
+## 🧠 Models
+| Model | Accuracy | ROC-AUC |
+|---|---:|---:|
+| **Logistic Regression** | **80.55%** | **0.8419** |
+| Random Forest | 80.13% | 0.8387 |
+| Decision Tree | 79.13% | 0.8351 |
 
-Dataset: IBM Telco Customer Churn dataset.
+Based on the documented evaluation, Logistic Regression produced the highest ROC-AUC and accuracy among the three tested models.
 
-Tutorial concepts referenced for binary classification, confusion matrices, ROC curves, and AUC were adapted to this customer churn prediction problem rather than directly reproducing the tutorial implementation.
+## 🛠️ Stack
+Python · Pandas · NumPy · Scikit-learn · Matplotlib · Google Colab
 
-## 👨‍💻 Author
+## 📊 Evaluation
+Accuracy · Precision · Recall · F1-score · ROC-AUC · Confusion matrix · ROC curves
 
-Satyam Kumar Singh
+## 📁 Project
+The complete notebook contains the full preprocessing, modelling, evaluation, visualizations, and conclusions.
+
+### 👨‍💻 Author
+**Satyam Kumar Singh**  
+B.Tech AI & ML
