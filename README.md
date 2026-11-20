@@ -1,6 +1,10 @@
 # 🤖 Thiranex Internship — Task 2
 ## Customer Churn Prediction
 
+## Open the project
+
+**[Explore the Telco churn notebook](Thiranex_Task_2_Predictive_Modeling_Telco_Churn%20%281%29.ipynb)**. Run it in Jupyter Notebook or Google Colab with the dataset and packages required by the notebook.
+
 [![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)](https://www.python.org/)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-Machine%20Learning-F7931E?logo=scikit-learn&logoColor=white)](https://scikit-learn.org/)
 [![Google Colab](https://img.shields.io/badge/Google%20Colab-Notebook-F9AB00?logo=googlecolab&logoColor=white)](https://colab.research.google.com/)
