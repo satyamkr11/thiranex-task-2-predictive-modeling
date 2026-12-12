@@ -1,0 +1,91 @@
+{
+  "data_sha256": "16320c9c1ec72448db59aa0a26a0b95401046bef5d02fd3aeb906448e3055e91",
+  "source_reference": "https://raw.githubusercontent.com/IBM/telco-customer-churn-on-icp4d/d5371f5d83a446ad5673cbcca3b814b926491f8a/data/Telco-Customer-Churn.csv",
+  "seed": 1729,
+  "inner_folds": 5,
+  "rows": 7043,
+  "group_count": 6972,
+  "train_rows": 5631,
+  "holdout_rows": 1412,
+  "train_churn": 1480,
+  "holdout_churn": 389,
+  "versions": {
+    "python": "3.13.11",
+    "pandas": "2.3.3",
+    "sklearn": "1.7.2",
+    "numpy": "2.5.5"
+  },
+  "comparison": [
+    {
+      "model": "random_forest",
+      "mean_ap": 0.6529636197297232,
+      "sd_ap": 0.036003541371109574,
+      "mean_roc_auc": 0.8464688148062818
+    },
+    {
+      "model": "logistic",
+      "mean_ap": 0.6493018276477798,
+      "sd_ap": 0.0309365764825231,
+      "mean_roc_auc": 0.8470562022470555
+    },
+    {
+      "model": "logistic_balanced",
+      "mean_ap": 0.6484109971514435,
+      "sd_ap": 0.031101157380845883,
+      "mean_roc_auc": 0.8468148648611795
+    },
+    {
+      "model": "decision_tree",
+      "mean_ap": 0.6043123879551368,
+      "sd_ap": 0.0358085199114045,
+      "mean_roc_auc": 0.8303824776981484
+    },
+    {
+      "model": "prior_baseline",
+      "mean_ap": 0.2628730586068914,
+      "sd_ap": 0.01950564415468708,
+      "mean_roc_auc": 0.5
+    }
+  ],
+  "selection": "random_forest",
+  "validation_threshold": {
+    "threshold": 0.21,
+    "accuracy": 0.7151482862724206,
+    "precision": 0.47698589458054935,
+    "recall": 0.8682432432432432,
+    "f1": 0.6157163392429325,
+    "f2": 0.7458788019503134,
+    "tn": 2742,
+    "fp": 1409,
+    "fn": 195,
+    "tp": 1285
+  },
+  "holdout": {
+    "roc_auc": 0.8406119407860846,
+    "average_precision": 0.6775550534406066,
+    "default": {
+      "threshold": 0.5,
+      "accuracy": 0.7946175637393768,
+      "precision": 0.6655518394648829,
+      "recall": 0.5115681233933161,
+      "f1": 0.5784883720930233,
+      "f2": 0.5363881401617251,
+      "tn": 923,
+      "fp": 100,
+      "fn": 190,
+      "tp": 199
+    },
+    "selected": {
+      "threshold": 0.21,
+      "accuracy": 0.7075070821529745,
+      "precision": 0.4827586206896552,
+      "recall": 0.8637532133676092,
+      "f1": 0.6193548387096774,
+      "f2": 0.7460035523978685,
+      "tn": 663,
+      "fp": 360,
+      "fn": 53,
+      "tp": 336
+    }
+  }
+}
